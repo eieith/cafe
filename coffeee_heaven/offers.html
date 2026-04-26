@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bean Boutique | Special Offers & Subscriptions</title>
+    <link href="./img/logo.png" rel="icon" type="image/png" sizes="32x32">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
@@ -36,19 +37,19 @@
 <div class="offer-grid">
     <div class="offer-card">
         <span class="badge-offer"><i class="fas fa-graduation-cap"></i> Student Discount</span>
-        <h3>15% OFF</h3>
+        <h2>15% OFF</h2>
         <p>Fuel your study session. Just show your student ID at the counter.</p>
         <button class="btn-main" onclick="showPromoCode('STUDENT15')">Get Code</button>
     </div>
     <div class="offer-card">
         <span class="badge-offer"><i class="fas fa-birthday-cake"></i> Birthday Special</span>
-        <h3>Free Pastry</h3>
+        <h2>Free Pastry</h2>
         <p>Born this month? Celebrate with a free pastry of your choice!</p>
         <button class="btn-main" onclick="showPromoCode('HBD-HAVEN')">Claim Gift</button>
     </div>
     <div class="offer-card">
         <span class="badge-offer"><i class="fas fa-heart"></i> Senior Citizens</span>
-        <h3>60+ RATES</h3>
+        <h2>60+ RATES</h2>
         <p>Special morning rates for our cherished 60+ community members.</p>
         <button class="btn-main" onclick="showPromoCode('SILVER-BREW')">View Rates</button>
     </div>
@@ -82,7 +83,7 @@
     </form>
     
     <div class="offer-record-box">
-        <h4><i class="fas fa-history"></i> Validated Offers History</h4>
+        <h3><i class="fas fa-history"></i> Validated Offers History</h3>
         <div id="recordListContainer" class="record-list">
             <!-- dynamically filled by script.js -->
         </div>
@@ -92,7 +93,7 @@
 <h2 style="text-align: center; margin-top: 2rem;"><i class="fas fa-box"></i> Coffee Subscriptions</h2>
 <div class="offer-grid">
     <div class="offer-card">
-        <h3>Explorer</h3>
+        <h2>Explorer</h2>
         <div class="offer-price">$19<span style="font-size: 1rem;">/mo</span></div>
         <ul>
             <li><i class="fas fa-check"></i> 1 bag (12oz) per month</li>
@@ -102,7 +103,7 @@
         <button class="btn-main" onclick="selectSubscription('Explorer')">Subscribe</button>
     </div>
     <div class="offer-card">
-        <h3>Connoisseur</h3>
+        <h2>Connoisseur</h2>
         <div class="offer-price">$34<span>/mo</span></div>
         <ul>
             <li><i class="fas fa-check"></i> 2 bags (12oz each)</li>
@@ -112,7 +113,7 @@
         <button class="btn-main" onclick="selectSubscription('Connoisseur')">Subscribe</button>
     </div>
     <div class="offer-card">
-        <h3>Family Roast</h3>
+        <h2>Family Roast</h2>
         <div class="offer-price">$49<span>/mo</span></div>
         <ul>
             <li><i class="fas fa-check"></i> 4 bags (bulk savings)</li>
@@ -126,18 +127,18 @@
 <footer class="main-footer">
     <div class="footer-container">
         <div class="footer-section">
-            <h3>Contact Us</h3>
+            <h2>Contact Us</h2>
             <p>📍 123 Coffee Lane, Yangon</p>
             <p>📞 +95 9 123 456 789</p>
             <p>✉️ hello@beanboutique.com</p>
         </div>
         <div class="footer-section">
-            <h3>Community Reviews</h3>
+            <h2>Community Reviews</h2>
             <p>"The subscription is amazing! Fresh coffee every month."</p>
             <span>- Loyal Subscriber</span>
         </div>
         <div class="footer-section">
-            <h3>Join the Club</h3>
+            <h2>Join the Club</h2>
             <form class="subscribe-form" id="footerSubscribe">
                 <input type="email" id="subscriberEmail" placeholder="Your Email Address" required>
                 <button type="submit" class="btn-subscribe">Subscribe Now</button>
@@ -145,10 +146,10 @@
             <div id="subscriptionReply" class="reply-box" style="display: none;">✨ Welcome to the club!</div>
         </div>
         <div class="footer-section">
-            <h3>Follow Us</h3>
+            <h2>Follow Us</h2>
             <div id="social-feed">
                 <!-- Social Media Plugin: Simple Instagram Feed -->
-                <iframe src="https://www.instagram.com/p/Cxample/embed/" width="100%" height="300" frameborder="0" scrolling="no" allowtransparency="true"></iframe>
+                    <iframe src="https://www.instagram.com/p/Cxample/embed/" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
         </div>
     </div>
